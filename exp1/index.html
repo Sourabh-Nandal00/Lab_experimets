@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Student Activity Management Portal">
+    <title>Student Activity Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header section -->
+    <header>
+        <h1>Student Activity Portal</h1>
+        <p>Explore events and activities in our university</p>
+    </header>
+
+    <!-- Navigation bar -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#events">Events</a>
+        <a href="#activities">Activities</a>
+        <a href="#register">Register</a>
+    </nav>
+
+    <!-- Main content -->
+    <main id="home">
+
+        <section>
+            <h2>Welcome Students!</h2>
+            <p>
+                Welcome to our Student Activity Portal.
+                Here you can find information about upcoming
+                events and take part in different activities
+                conducted by our university.
+            </p>
+        </section>
+
+        <!-- Upcoming events -->
+        <section id="events">
+            <h2>Upcoming Events</h2>
+
+            <article>
+                <h3>Technical Fest 2026</h3>
+                <p>Date: 10 December 2026</p>
+                <p>Join us for coding competitions, project
+                    exhibitions and technical activities.</p>
+            </article>
+
+            <article>
+                <h3>Sports Day</h3>
+                <p>Date: 15 December 2026</p>
+                <p>Participate in different sports and show
+                    your talent.</p>
+            </article>
+
+            <article>
+                <h3>Cultural Fest</h3>
+                <p>Date: 20 December 2026</p>
+                <p>Enjoy music, dance, drama and other
+                    cultural performances.</p>
+            </article>
+        </section>
+
+        <!-- University activities -->
+        <section id="activities">
+            <h2>University Activities</h2>
+
+            <article>
+                <h3>Technical Club</h3>
+                <p>Learn programming, robotics and new technologies.</p>
+            </article>
+
+            <article>
+                <h3>Literature Club</h3>
+                <p>Take part in writing, reading and speaking activities.</p>
+            </article>
+
+            <article>
+                <h3>Sports Club</h3>
+                <p>Join different indoor and outdoor sports activities.</p>
+            </article>
+        </section>
+
+        <!-- Extra information -->
+        <aside>
+            <h2>Important Notice</h2>
+            <p>
+                Students should register before the last date
+                of each event. Carry your university ID card
+                while attending events.
+            </p>
+        </aside>
+
+        <!-- Registration form -->
+        <section id="register">
+
+            <h2>Student Registration Form</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <label for="roll">University Roll Number:</label>
+                <input type="text" id="roll" name="roll" placeholder="Enter your roll number" required>
+
+                <label for="branch">Select Your Branch:</label>
+                <select id="branch" name="branch" required>
+                    <option value="">Select Branch</option>
+                    <option value="cse">Computer Science</option>
+                    <option value="ece">Electronics</option>
+                    <option value="eee">Electrical</option>
+                    <option value="mech">Mechanical</option>
+                    <option value="civil">Civil</option>
+                </select>
+
+                <p>Choose Your Year:</p>
+
+                <input type="radio" id="first" name="year" value="1st year" required>
+                <label for="first">First Year</label>
+
+                <input type="radio" id="second" name="year" value="2nd year">
+                <label for="second">Second Year</label>
+
+                <input type="radio" id="third" name="year" value="3rd year">
+                <label for="third">Third Year</label>
+
+                <input type="radio" id="fourth" name="year" value="4th year">
+                <label for="fourth">Fourth Year</label>
+
+                <p>Select Activities:</p>
+
+                <input type="checkbox" id="coding" name="activities" value="Coding">
+                <label for="coding">Coding</label>
+
+                <input type="checkbox" id="sports" name="activities" value="Sports">
+                <label for="sports">Sports</label>
+
+                <input type="checkbox" id="dance" name="activities" value="Dance">
+                <label for="dance">Dance</label>
+
+                <input type="checkbox" id="music" name="activities" value="Music">
+                <label for="music">Music</label>
+
+                <label for="event">Select Event:</label>
+                <select id="event" name="event" required>
+                    <option value="">Choose an Event</option>
+                    <option value="technical">Technical Fest</option>
+                    <option value="sports">Sports Day</option>
+                    <option value="cultural">Cultural Fest</option>
+                </select>
+
+                <label for="message">Why do you want to participate?</label>
+                <textarea id="message" name="message" rows="4" placeholder="Write something here..."></textarea>
+
+                <input type="checkbox" id="agree" name="agree" required>
+                <label for="agree">I agree to the registration details.</label>
+
+                <button type="submit">Submit Registration</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Student Activity Portal | University</p>
+        <p>Contact: studentportal@university.edu</p>
+        <p>Copyright 2026. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
