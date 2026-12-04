@@ -1,0 +1,294 @@
+
+/* Basic settings */
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #356b9a;
+    --bg-color: #eeeeee;
+    --card-bg: white;
+    --text-color: #333333;
+    --border-color: #cccccc;
+    --shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+
+    --space: 15px;
+}
+
+/* Dark mode */
+
+body:has(#theme:checked) {
+    --primary-color: #72a9dc;
+    --bg-color: #20242b;
+    --card-bg: #303640;
+    --text-color: #f1f1f1;
+    --border-color: #555d68;
+    --shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Hide checkbox */
+
+#theme {
+    display: none;
+}
+
+/* Body */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Header */
+
+header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 15px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    margin: 5px;
+    font-size: 24px;
+}
+
+/* Navigation */
+
+nav {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+}
+
+/* Theme button */
+
+.theme-btn {
+    background-color: white;
+    color: #333;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.theme-btn:hover {
+    background-color: #dddddd;
+}
+
+/* Welcome section */
+
+.welcome {
+    padding: 25px;
+    margin: var(--space);
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+}
+
+.welcome h2 {
+    color: var(--primary-color);
+}
+
+/* Dashboard */
+
+.dashboard {
+    padding: var(--space);
+}
+
+.dashboard h2 {
+    color: var(--primary-color);
+}
+
+/* Cards */
+
+.card-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.card {
+    background-color: var(--card-bg);
+    color: var(--text-color);
+    padding: 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+
+    container-type: inline-size;
+
+    animation: appear 0.6s ease;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Card emoji */
+
+.emoji {
+    font-size: 35px;
+}
+
+/* Card headings */
+
+.card h3 {
+    color: var(--primary-color);
+}
+
+/* Card links */
+
+.card a {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    text-decoration: none;
+    padding: 9px;
+    border-radius: 4px;
+    margin-top: 10px;
+}
+
+.card a:hover {
+    opacity: 0.8;
+}
+
+/* Using has selector */
+
+.card:has(a:hover) {
+    border: 2px solid var(--primary-color);
+}
+
+/* Announcement card */
+
+.card.announcement {
+    border-left: 5px solid orange;
+}
+
+/* Container query */
+
+@container (min-width: 300px) {
+
+    .card h3 {
+        font-size: 22px;
+    }
+
+    .card p {
+        font-size: 16px;
+    }
+
+}
+
+/* Important information */
+
+aside {
+    background-color: var(--card-bg);
+    padding: 20px;
+    margin: var(--space);
+    border-left: 5px solid var(--primary-color);
+}
+
+/* Footer */
+
+footer {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 25px;
+}
+
+/* Animation */
+
+@keyframes appear {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* Tablet */
+
+@media (min-width: 600px) {
+
+    .card-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* Desktop */
+
+@media (min-width: 900px) {
+
+    .card-container {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    main {
+        max-width: 1300px;
+        margin: auto;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 599px) {
+
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
+
+/* Keyboard accessibility */
+
+a:focus-visible,
+.theme-btn:focus-visible {
+    outline: 3px solid orange;
+    outline-offset: 3px;
+}
