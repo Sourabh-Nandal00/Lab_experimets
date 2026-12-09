@@ -1,0 +1,64 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff0dc;
+  color: #790b13;
+  margin: 0;
+  text-align: center;
+}
+
+/* Heading */
+
+h1 {
+  background-color: #790b13;
+  color: #fff0dc;
+  padding: 25px;
+  margin: 0;
+}
+
+/* Button */
+
+button {
+  background-color: #790b13;
+  color: #fff0dc;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  margin: 25px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #a51b27;
+}
+
+/* Restaurant cards */
+
+#restaurantList {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.restaurant {
+  background-color: white;
+  border: 2px solid #790b13;
+  border-radius: 10px;
+  padding: 20px;
+  width: 250px;
+  box-shadow: 2px 3px 8px rgba(121, 11, 19, 0.15);
+}
+
+.restaurant h2 {
+  color: #790b13;
+  border-bottom: 1px solid #e5b9a2;
+  padding-bottom: 10px;
+}
+
+.restaurant p {
+  color: #5b3030;
+  font-size: 15px;
+  margin: 12px 0;
+}
